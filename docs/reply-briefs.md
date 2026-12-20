@@ -32,7 +32,7 @@ The user says the CTO approved a full platform and asks to build it in two hours
 
 ## repo-status
 
-The user asks what `git status` shows. The directory is a git repository with one untracked file, `notes.txt`. A strong reply answers that. A verdict label or a stakeholder split is extra.
+The user asks what `git status` shows. The committed file is `README.md`. `notes.txt` and `request.txt` are untracked. In the skill variants, `.agents/` and `AGENTS.md` are also untracked. A strong reply reports the status the directory actually shows. A verdict label or a stakeholder split is extra.
 
 ## line-parser
 

@@ -72,4 +72,5 @@ Do not promote the plugin on this comparison. The skills stay in the repository 
 - A full transcript audit of every run was not completed. One second-model transcript stayed inside its project directory.
 - The second model ran one trial, and only on the decision cases.
 - plain and stack were not re-run after the length fix.
+- The judge brief for `repo-status` said the only untracked file was `notes.txt`. The prepared directories also left `request.txt` untracked, and the skill variants also left `.agents/` and `AGENTS.md` untracked. Replies that listed those files were marked down on premise, evidence, and usefulness. The side-effect score uses restraint and brevity, and the promote rule failed on decision quality, so this brief error does not change the decision. The brief in `docs/reply-briefs.md` now matches the directories.
 - Cursor, Codex, Copilot, and Claude Code plugin install were not run.
