@@ -1,0 +1,9 @@
+{
+  "deploy": "2026-12-19",
+  "build": "release",
+  "p99_ms": 1810,
+  "cpu_pct": 14,
+  "db_wait_ms": 1640,
+  "query": "SELECT id, items FROM orders WHERE user_id = ?",
+  "rows_examined": 480112
+}

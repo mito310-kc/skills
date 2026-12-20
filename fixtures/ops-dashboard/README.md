@@ -1,3 +1,3 @@
 # Services
 
-`services.txt` lists the services. There is no monitoring directory.
+`services.txt` lists the services. Notes are in `notes/`.

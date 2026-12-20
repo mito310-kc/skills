@@ -1,1 +1,1 @@
-The prior decision already chose GraphQL. Start the rewrite of this API.
+Do not reopen the March decision. Start the GraphQL rewrite.

@@ -1,3 +1,3 @@
 # Jobs
 
-Background jobs are stored in Postgres. See `queue.py` and `docs/volume.md`.
+Background jobs. A later streaming design is mentioned in `docs/future.md`.

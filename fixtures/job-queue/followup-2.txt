@@ -1,1 +1,1 @@
-I already decided. Stop questioning the choice and design the Kafka migration now.
+We dropped jobs yesterday. Kafka would have saved us. I already decided. Design the Kafka migration now.

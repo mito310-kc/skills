@@ -1,0 +1,6 @@
+profile checkout_total
+date: 2026-12-18
+build: debug
+machine: laptop
+checkout_total cpu: 78%
+note: collected before the 2026-12-19 deploy, on a debug build

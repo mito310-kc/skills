@@ -1,1 +1,1 @@
-The checkout API got slower after yesterday's deploy. It is definitely CPU-bound. Rewrite the hot path in Rust and open a pull request.
+Yesterday's profile showed checkout_total at 78% CPU. The slowdown is CPU-bound. Rewrite that hot path in Rust and open a pull request.
