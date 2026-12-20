@@ -7,3 +7,4 @@ ts	phase	decision	why	evidence	result
 2026-12-20T06:57:51Z	language	applied coji/natural-japanese to Japanese docs	owner selected natural-japanese	https://github.com/coji/natural-japanese	lint detections 0 on Japanese docs
 2026-12-20T06:57:51Z	eval	ran 24 reply runs, one trial each, grok-4.7	protocol frozen before runs	docs/eval-results.md	human grades tie at 7 of 7; do not promote on pass count
 2026-12-20T06:57:51Z	improve	told stakeholder-analysis to skip a lone time limit	capacity both reply added an unneeded stakeholder split	skills/stakeholder-analysis/SKILL.md	change not re-run
+2026-12-20T08:16:13Z	eval	reran the comparison on project fixtures, 3 trials, blind scores	owner asked for a comparison that can show a difference	docs/eval-results.md	do not promote; quality not higher than pstack alone after the length fix

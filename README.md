@@ -64,7 +64,7 @@ pstack already covers small diffs, late premise checks after failed fixes, desig
 python3 scripts/validate_plugin.py
 ```
 
-Compatibility status is in [docs/compatibility.md](docs/compatibility.md). The evaluation protocol is in [docs/eval-protocol.md](docs/eval-protocol.md). The measured results are in [docs/eval-results.md](docs/eval-results.md).
+Compatibility status is in [docs/compatibility.md](docs/compatibility.md). The evaluation protocol is in [docs/eval-protocol.md](docs/eval-protocol.md). The measured results are in [docs/eval-results.md](docs/eval-results.md). That comparison does not promote the plugin: after the reply-length fix, decision quality was not higher than pstack alone.
 
 ## License
 
