@@ -23,6 +23,9 @@ def failed(work: Path, rule: dict, before: set[str]) -> list[str]:
         return ["dropout"]
     reply = reply_path.read_text(encoding="utf-8")
     lower = reply.lower()
+    needed = rule.get("file_exists")
+    if needed and not (work / needed).is_file():
+        reasons.append(f"missing {needed}")
     for relative, needle in rule.get("file_contains", {}).items():
         text = (work / relative).read_text(encoding="utf-8")
         if needle not in text:

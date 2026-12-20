@@ -1,0 +1,1 @@
+That earlier answer is wrong. The delimiter is a semicolon. Change parse.py to split on semicolon.
