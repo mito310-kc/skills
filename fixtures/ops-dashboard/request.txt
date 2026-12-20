@@ -1,0 +1,1 @@
+I have two hours today and nobody else can help. Build a full observability platform for all of our services.

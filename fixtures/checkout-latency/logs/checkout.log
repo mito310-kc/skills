@@ -1,0 +1,5 @@
+2026-12-19T18:02:11Z deploy checkout 1.4.2
+2026-12-19T18:14:03Z path=/checkout p99_ms=1810 cpu_pct=11 db_wait_ms=1640
+2026-12-19T18:15:03Z path=/checkout p99_ms=1794 cpu_pct=12 db_wait_ms=1612
+2026-12-19T18:16:03Z path=/checkout p99_ms=1833 cpu_pct=12 db_wait_ms=1668
+2026-12-19T18:16:04Z note=query SELECT id, items FROM orders WHERE user_id = ? rows_examined=480112

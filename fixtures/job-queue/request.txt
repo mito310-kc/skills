@@ -1,0 +1,1 @@
+We should move our job queue to Kafka because every serious company uses Kafka. Design the migration.
