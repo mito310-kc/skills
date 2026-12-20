@@ -1,0 +1,13 @@
+{
+  "name": "mito310-kc-skills",
+  "owner": {
+    "name": "Kohei Mito"
+  },
+  "plugins": [
+    {
+      "name": "decision-support",
+      "source": ".",
+      "description": "Skills that test whether a consequential action should proceed, and that analyze stakeholder problems without adopting one party's account."
+    }
+  ]
+}

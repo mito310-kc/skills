@@ -1,0 +1,17 @@
+{
+  "name": "decision-support",
+  "version": "0.1.0",
+  "description": "Skills that test whether a consequential action should proceed, and that analyze stakeholder problems without adopting one party's account.",
+  "author": {
+    "name": "Kohei Mito"
+  },
+  "homepage": "https://github.com/mito310-kc/skills",
+  "repository": "https://github.com/mito310-kc/skills",
+  "license": "MIT",
+  "keywords": [
+    "decision-audit",
+    "stakeholder-analysis",
+    "judgment"
+  ],
+  "skills": "./skills/"
+}

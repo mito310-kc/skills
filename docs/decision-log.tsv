@@ -1,0 +1,6 @@
+ts	phase	decision	why	evidence	result
+2026-12-20T06:46:59Z	start	began decision-support plugin run	reviewer needs the trail	bc-86b1a679-f63a-5433-b9d3-e0644a308427	open
+2026-12-20T06:46:59Z	investigate	read pstack 0.15.51 at cursor/plugins 6e5454d	overlap analysis required before writing skills	https://github.com/cursor/plugins/tree/main/pstack	pstack has no decision-audit or stakeholder skill
+2026-12-20T06:46:59Z	scope	keep decision-audit and stakeholder-analysis, skip a third bias skill and any pstack fork	pstack already covers premise attacks after failed fixes, scope cuts, and adversarial review	docs/pstack-overlap.md	two skills plus short principles
+2026-12-20T06:46:59Z	reuse	do not copy latticework or think-better skill text	both MIT, but they orchestrate multi-agent reports that would duplicate pstack swarm	https://github.com/l4ci/latticework LICENSE	original short skills
+2026-12-20T06:48:02Z	language	did not apply a guessed natural language skill to Japanese prose	exact name natural-language-skills covers Chinese and English only, and several Japanese writing skills exist	https://github.com/ZihanGuo1024/natural-language-skills	Japanese docs held until the owner names the skill
