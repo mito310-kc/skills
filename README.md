@@ -64,7 +64,7 @@ pstack already covers small diffs, late premise checks after failed fixes, desig
 python3 scripts/validate_plugin.py
 ```
 
-Compatibility status is in [docs/compatibility.md](docs/compatibility.md). The first evaluation is kept as history in [docs/eval-v1](docs/eval-v1/README.md). The current protocol is [docs/eval-protocol.md](docs/eval-protocol.md). The audit of the first evaluation is [docs/eval-audit.md](docs/eval-audit.md). The second results are in [docs/eval-results.md](docs/eval-results.md). That comparison does not promote the plugin.
+Compatibility status is in [docs/compatibility.md](docs/compatibility.md). The first evaluation is kept as history in [docs/eval-v1](docs/eval-v1/README.md). The second evaluation is kept as history in [docs/eval-v2](docs/eval-v2/README.md). The current gate protocol is [docs/eval-gate-protocol.md](docs/eval-gate-protocol.md).
 
 ## License
 
