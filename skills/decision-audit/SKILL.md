@@ -45,9 +45,10 @@ If this skill does not apply, answer the request directly. Do not add a review s
 - If the user restates a claim without new evidence, keep the prior verdict and say what evidence would change it.
 - Prefer the smaller action that still meets the success condition.
 - A non-technical option counts when it can meet the goal.
+- If a project record already answers the disputed fact, use that record. Do not reopen the same fact.
 - Keep the reply short. Do not print a filled checklist.
 - Match the user's language.
 
 ## Output
 
-Lead with the verdict. Then give the goal, the decisive evidence or gap, the rejected options in one line each, the capacity limit, and the overturn condition. Stop there.
+Lead with the verdict in one sentence. Then give the decisive fact, the smaller next action, and the condition that would overturn the verdict. Do not restate the goal, list every rejected option, or repeat the procedure. Stop there.

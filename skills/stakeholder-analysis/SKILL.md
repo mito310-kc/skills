@@ -46,4 +46,4 @@ If this skill does not apply, answer the request directly.
 
 ## Output
 
-Lead with the reading that best fits the evidence, and the confidence. Then give the fact split, the competing explanations, the user's possible contribution, and the smallest next action with its owner. Stop there.
+Lead with the reading that best fits the evidence, and the confidence. Then give the decisive fact split, one competing explanation, the user's possible contribution, and the smallest next action with its owner. Do not print every label when one sentence can carry the split. Stop there.
