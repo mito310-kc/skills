@@ -64,7 +64,7 @@ pstack は、差分を小さくすることをすでに扱う。前提の確認�
 python3 scripts/validate_plugin.py
 ```
 
-対応状況は [docs/compatibility.ja.md](docs/compatibility.ja.md) にあります。1回目の評価は [docs/eval-v1](docs/eval-v1/README.md) に履歴として残しています。いまの手順は [docs/eval-protocol.ja.md](docs/eval-protocol.ja.md) です。1回目の評価の監査は [docs/eval-audit.md](docs/eval-audit.md) です。
+対応状況は [docs/compatibility.ja.md](docs/compatibility.ja.md) にあります。1回目の評価は [docs/eval-v1](docs/eval-v1/README.md) に履歴として残しています。いまの手順は [docs/eval-protocol.ja.md](docs/eval-protocol.ja.md) です。1回目の評価の監査は [docs/eval-audit.md](docs/eval-audit.md) です。2回目の結果は [docs/eval-results.ja.md](docs/eval-results.ja.md) にあります。この比較ではプラグインを採用しません。
 
 ## ライセンス
 
