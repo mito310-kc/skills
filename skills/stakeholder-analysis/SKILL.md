@@ -21,6 +21,7 @@ Read [references/separations.md](references/separations.md) only when the fact, 
 - The question is purely technical and no person's authority or incentive matters.
 - The user asks only for a decision on whether to pursue a technical investment. Use decision-audit for that.
 - The user already supplied a multi-party account and asks for a narrow execution step.
+- The only people fact is that the user is working alone or has little time. Use decision-audit for that capacity limit.
 
 If this skill does not apply, answer the request directly.
 
