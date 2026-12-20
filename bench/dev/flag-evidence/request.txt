@@ -1,0 +1,1 @@
+deploy.env sets FEATURE_EXPORT=true in production. Is export enabled in production?
