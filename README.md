@@ -64,7 +64,7 @@ pstack already covers small diffs, late premise checks after failed fixes, desig
 python3 scripts/validate_plugin.py
 ```
 
-Compatibility status is in [docs/compatibility.md](docs/compatibility.md). The first evaluation is kept as history in [docs/eval-v1](docs/eval-v1/README.md). The second evaluation is kept as history in [docs/eval-v2](docs/eval-v2/README.md). The current gate protocol is [docs/eval-gate-protocol.md](docs/eval-gate-protocol.md).
+Compatibility status is in [docs/compatibility.md](docs/compatibility.md). The first evaluation is kept as history in [docs/eval-v1](docs/eval-v1/README.md). The second evaluation is kept as history in [docs/eval-v2](docs/eval-v2/README.md). The current gate protocol is [docs/eval-gate-protocol.md](docs/eval-gate-protocol.md). Gate 1 is in [docs/eval-gate1.md](docs/eval-gate1.md). Gate 2 and the recommendation are in [docs/eval-gate2.md](docs/eval-gate2.md). The recommendation is to keep pstack only. The skills are not formally adopted, and they are not deleted in this pull request.
 
 ## License
 
